@@ -7,12 +7,12 @@
 Summary:	B::Utils - helper functions for op tree manipulation
 Summary(pl.UTF-8):	B::Utils - funkcje pomocnicze do operacji na drzewie op
 Name:		perl-B-Utils
-Version:	0.27
-Release:	10
+Version:	0.29
+Release:	1
 License:	GPL or Artistic
 Group:		Development/Languages/Perl
-Source0:	http://www.cpan.org/modules/by-module/B/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	340d6461afcec016ce6d0a0ba27290ba
+Source0:	https://www.cpan.org/modules/by-authors/id/E/ET/ETHER/B-Utils-%{version}.tar.gz
+# Source0-md5:	bec2ec5769d018143690b67e8efd7202
 URL:		https://metacpan.org/dist/B-Utils
 BuildRequires:	perl-ExtUtils-Depends >= 0.302
 BuildRequires:	perl-devel >= 1:5.8.0
